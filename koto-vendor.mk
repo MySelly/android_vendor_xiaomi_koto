@@ -892,6 +892,7 @@ PRODUCT_PACKAGES += \
     libmipc \
     libmisight \
     libmnetlink_v104 \
+    libmnl-mt6789 \
     libmorpho_HdrChecker \
     libmorpho_ImageRefiner \
     libmorpho_video_stabilizer \
@@ -1265,7 +1266,7 @@ PRODUCT_PACKAGES += \
     android.hardware.usb-aidl-service.mediatek.xml \
     android.hardware.usb.gadget-aidl-service.mediatek.xml \
     dms-service.xml \
-    gnss-default.xml \
+    gnss-koto.xml \
     gnss-mtk.xml \
     lights-mtk-default.xml \
     manifest_allocator.xml \

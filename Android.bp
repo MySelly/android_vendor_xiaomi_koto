@@ -7376,6 +7376,30 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmnl-mt6789",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libmnl-mt6789.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libmorpho_HdrChecker",
     owner: "xiaomi",
     strip: {
@@ -19371,9 +19395,9 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "gnss-default.xml",
+    name: "gnss-koto.xml",
     owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/gnss-default.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/gnss-koto.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -20700,7 +20724,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/mnld",
             ],
             shared_libs: [
-                "libmnl",
+                "libmnl-mt6789",
                 "libcurl",
                 "libcutils",
                 "libnvram",
