@@ -6,6 +6,8 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/koto
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/koto/proprietary/system_ext/etc/init/init.vtservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.vtservice.rc \
+    vendor/xiaomi/koto/proprietary/system_ext/etc/sysconfig/com.mediatek.ims.config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.mediatek.ims.config.xml \
     vendor/xiaomi/koto/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
     vendor/xiaomi/koto/proprietary/vendor/etc/_mi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/_mi.xml \
     vendor/xiaomi/koto/proprietary/vendor/etc/aidl/hfp/hfp_codec_capabilities.xml_mtk:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/hfp/hfp_codec_capabilities.xml_mtk \
@@ -517,8 +519,17 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/init.md_apps.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.md_apps.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/init.touch.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.touch.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/init.vendor.ins.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.ins.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.volte_imcb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_imcb.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.volte_imsm_93.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_imsm_93.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.volte_md_status.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_md_status.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.volte_stack.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_stack.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.volte_ua.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.volte_ua.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.vtservice_aidl.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vtservice_aidl.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.wfca.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wfca.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/init.wlan_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wlan_drv.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/init.wmt_drv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wmt_drv.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/init.wod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.wod.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/init/ipsec_mon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipsec_mon.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/lights-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights-mtk-default.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/memtrack-koto.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack-koto.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/mtk_agpsd_p.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtk_agpsd_p.rc \
@@ -540,6 +551,29 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram-sevice.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/vendor.mediatek.hardware.nwk_opt@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nwk_opt@1.0-service.rc \
     vendor/xiaomi/koto/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.conf \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootCA.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootG2.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootG3.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/DigiCertGlobalRootG3.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/Entrust.net_Certification_Authority_2048.cer:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/Entrust.net_Certification_Authority_2048.cer \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/EntrustRootCertificationAuthorityG2_root.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/EntrustRootCertificationAuthorityG2_root.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/GeoTrust_PCA_G3_Root.der:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/GeoTrust_PCA_G3_Root.der \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/GeoTrust_Primary_CA.der:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/GeoTrust_Primary_CA.der \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/GeoTrust_Primary_CA_G2_ECC.der:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/GeoTrust_Primary_CA_G2_ECC.der \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/GlobalSign_root_CA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/GlobalSign_root_CA.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/GoDaddyRootCertificateAuthorityG2.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/GoDaddyRootCertificateAuthorityG2.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/LibertyGlobalEnterprise-Root-CA-G1.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/LibertyGlobalEnterprise-Root-CA-G1.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/Root-R3.cer:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/Root-R3.cer \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/Root_CA_1003.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/Root_CA_1003.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/USERTrustRSACertificationAuthority.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/USERTrustRSACertificationAuthority.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/VeriSignClass3G4.der:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/VeriSignClass3G4.der \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/VeriSignClass3G5.der:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/VeriSignClass3G5.der \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/VeriSignUniversalRootCertification.der:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/VeriSignUniversalRootCertification.der \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/gold.cer:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/gold.cer \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/root-singtel.crt:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/root-singtel.crt \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ipsec.d/cacerts/thawte.der:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ipsec.d/cacerts/thawte.der \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/ssl/openssl.cnf:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/ssl/openssl.cnf \
+    vendor/xiaomi/koto/proprietary/vendor/etc/ipsec/strongswan.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ipsec/strongswan.conf \
     vendor/xiaomi/koto/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
     vendor/xiaomi/koto/proprietary/vendor/etc/misound_res.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res.bin \
     vendor/xiaomi/koto/proprietary/vendor/etc/misound_res_headphone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/misound_res_headphone.bin \
@@ -696,6 +730,7 @@ PRODUCT_PACKAGES += \
     libpqsharememory \
     libpqtuning \
     libsdrparser \
+    libverno \
     arm.graphics-V5-ndk \
     libaiselector \
     libdpframework \
@@ -709,6 +744,9 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mmagent-V1-ndk \
     vendor.mediatek.hardware.mms-V1-ndk \
     vendor.mediatek.hardware.pq_aidl-V7-ndk \
+    libipsec_ims_shr \
+    libvolte_core_shr \
+    libvolte_xdmc_shr \
     AVCSecureVdecCA \
     HEVCSecureVdecCA \
     VP9SecureVdecCA \
@@ -743,6 +781,7 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.gnss.batching-impl \
     vendor.mediatek.hardware.mtkpower-aidl-impl \
     vendor.mediatek.hardware.nvram-impl \
+    vendor.mediatek.hardware.videotelephony-impl \
     libAVCSecureVencCA \
     libCamera_gc05a2trulyfrontmipiraw_3rd_Capture \
     libCamera_gc05a2trulyfrontmipiraw_3rd_Preview \
@@ -840,6 +879,7 @@ PRODUCT_PACKAGES += \
     libcapctrl \
     libcarrierconfig \
     libccci_util \
+    libcharon-ss \
     libcmdl_ndk.mtk.vndk \
     libcodec2_fsr \
     libcodec2_mtk_c2store \
@@ -859,6 +899,8 @@ PRODUCT_PACKAGES += \
     libcodec2_vpp_rs_plugin \
     libcomposer_ext \
     libconnfem \
+    libcrypto-md \
+    libcurl-md \
     libcustom_nvram \
     libcvsd_mtk \
     libdapparamstorage \
@@ -883,6 +925,7 @@ PRODUCT_PACKAGES += \
     libhevce_sb.ca7.android \
     libhfmanager \
     libhwm \
+    libhydra \
     libifcutils_mtk \
     libimagebuffer_wrapper \
     libimgsensorca \
@@ -945,10 +988,13 @@ PRODUCT_PACKAGES += \
     libremosaiclib \
     librilfusion \
     libsilkybrightnesscore \
+    libsimaka \
     libspatializerparamstorage \
     libspeech_enh_lib \
     libspeechparser_vendor \
+    libssl-md \
     libstorage_otp \
+    libstrongswan \
     libswtcc \
     libsysenv \
     libteecli \
@@ -961,6 +1007,7 @@ PRODUCT_PACKAGES += \
     libviamipc-ril \
     libvp8dec_sa.ca7 \
     libvp9dec_sa.ca7 \
+    libwo \
     libwpfa \
     arm.mali.platform-V2-ndk \
     gc05a2_truly_front_mipi_raw_IdxMgr \
@@ -1260,7 +1307,29 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.nwk_opt_new-V1-ndk \
     vendor.mediatek.hardware.power@1.1 \
     vendor.mediatek.hardware.power@2.0 \
+    vendor.mediatek.hardware.videotelephony-V1-ndk_vendor \
     vpp_hdrmeta_handler_plugin \
+    libcomutils \
+    libimsma \
+    libimsma_adapt \
+    libimsma_rtp \
+    libimsma_socketwrapper \
+    libmtk_vt_service \
+    libmtk_vt_wrapper \
+    libsignal \
+    libsink-mtk \
+    libsource \
+    libvcodec_cap \
+    libvcodec_capenc \
+    libvt_avsync \
+    vendor.mediatek.hardware.videotelephony-V1-ndk \
+    vendor.mediatek.hardware.videotelephony@1.0 \
+    ImsService \
+    MtkGbaService \
+    MtkTelephonyAssist \
+    mediatek-ims-base \
+    mediatek-ims-extension-plugin \
+    mediatek-telephony-base \
     CommandService.xml \
     android.hardware.bluetooth-service-mediatek.xml \
     android.hardware.boot-service.mtk.xml \
@@ -1289,6 +1358,8 @@ PRODUCT_PACKAGES += \
     vendor.dolby.media.c2-default-service-dax.xml \
     ccci_mdinit \
     ccci_rpcd \
+    charon \
+    epdg_wod \
     fuelgauged \
     fuelgauged_nvram \
     gsm0710muxd \
@@ -1319,6 +1390,8 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.nvram-service \
     vendor.mediatek.hardware.nwk_opt@1.0-service \
     vendor.mediatek.hardware.pq_aidl-service \
+    vtservice_aidl \
+    ipsec_mon \
     iwpriv \
     mi_thermald \
     mnld \
@@ -1328,10 +1401,19 @@ PRODUCT_PACKAGES += \
     muxreport \
     netdagent \
     nvram_daemon \
+    starter \
     stp_dump3 \
+    stroke \
     tee-supplicant \
+    volte_imcb \
+    volte_imsm_93 \
+    volte_md_status \
+    volte_stack \
+    volte_ua \
+    wfca \
     wmt_launcher \
-    wmt_loader
+    wmt_loader \
+    vtservice
 
 PRODUCT_PACKAGES += \
     vendor_bin_hw_android_hardware_graphics_allocator-V2-service-mediatek \
@@ -1577,3 +1659,7 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libvcodecdrv_v3a_so \
     vendor_lib64_libvpudv3a_vcodec_so \
     vendor_lib64_mtkcam_libmtkcam_streaminfo_plugin-p1stt_so
+
+PRODUCT_BOOT_JARS += \
+    system_ext:mediatek-ims-base \
+    system_ext:mediatek-telephony-base
